@@ -1,0 +1,1 @@
+Welcome to the ghc-proposals wiki! Contributors can create and edit wiki pages here to work out the details of a hard-to-specify proposal. Pages here are meant to be *temporary*: the final details from the design process should all be incorporated into any resulting proposal. After a page's usefulness is spent, please mark it as historical, pointing to the final proposal.
