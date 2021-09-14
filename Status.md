@@ -1,49 +1,49 @@
 This wikipage contains the latest of the status summaries that the secretary tends to send around on the mailing list..
 
-Latest update: 2021-07-01
+Latest update: 2021-09-14
 
 ---
 
 ```
-We currently have to act on the following 9 proposals, up by 1.
+We currently have to act on the following 9 proposals, same as last round.
 
 ## Waiting for committee decision
 
 #281: Visible 'forall' in types of terms, Shepherd: Richard
-      Richard recommends to accep this. It kicked off
-      a discussion about points that one could argue have
-      been covered by #378 already. Conversation has stalled
-      since a month.
-      Simon M, Richard, can you make progress on your conversation?
+      2021-07-19: After still some more discussion, Richard again recommends
+      to accept this, answering Simon M’s questions.
+      Simon, are you fine with that?
 
 #283: Local modules, Shepherd: Arnaud
-      Arnaud recommends to accepts, and wants more opinions.
-      Please give it! 
+      2021-05-20: Arnaud recommends to accepts, and wants more opinions.
+      Opinions still sparse. Please give it! 
 
 #302: Lambda expressions with guards and multiple clauses, Shepherd: SPJ
-      Committee is preparing a vote
+      2021-07-29: Vote done, one open question about pragma design.
 
-#351: NoIncomplete, Shepherd: Vitaly
-      Looks like it’s going to be rejected, since people are partial
-      to -Wpartial instead. Waiting for the author to concur.
+#319: NoFallibleDo, Shepherd: Alejandro
+      2021-07-23: Rejection recommended
+      Committee comments please?
 
 #392: Clarify modifiers design principle (Shepherd: Alejandro)
-      One comment only so far, please add more.
+      2021-07-23: Alejandro asked for more eyes.
+      Discussion about grammar and compatibility with #390 open
 
 #409: Exportable named defaults, Shepherd: Eric
-      Deliberations about import behavior is going on.
+      2021-09-10: SPJ wants to have a last look, reminder is set
 
 #412: splice imports, Shepherd: Vladislav
-      Positive feedback so far. Shall we accept it, Vladislav?
+      2021-06-24: Acceptance recommended
+      Positive feedback so far, but more discussion
+      Shall we accept it, Vladislav?
 
 
 ## Waiting for Shepherd action
 
-#390: Fine-grained pragmas, Shepherd: Vitaly
-      Vitaly, this is back from revision. What do you think about it?
-
 #400: Constrained COMPLETE sets, Shepherd: Vladislav
-      Waiting for recommendation.
-      Vladislav, the author says they addressed your concerns,
-      and it’s now again in your court.
+      2021-06-22: Waiting for recommendation.
+      Vladislav, time to get active!
+
+#425: Invisible binders in type declarations, Shepherd: Richard
+      2021-08-13: Waiting for recommendation.
 ```
