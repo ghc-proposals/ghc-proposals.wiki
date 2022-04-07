@@ -1,37 +1,31 @@
 This wikipage contains the latest of the status summaries that the secretary tends to send around on the mailing list..
 
-Latest update: 2021-12-15
+Latest update: 2022-04-07
 
 ---
 
 ```
-
-We currently have to act on the following 6 proposals, down by 3:
+We currently have to act on the following 4 proposals, down by 2 since last update:
 
 ## Waiting for committee decision
 
-#452: Articulate principles for GHC evolution (Shepherd: SPJ)
-      2021-12-15: Ongoing discussion, heading for acceptance
+#451: Sized Literals, Shepherd: Simon M.
+      2022-01-11: Recommendation to accept by Simon
+      Simon asked the committee for the color of the shed!
+      Please all weigh in!
 
-#425: Invisible binders in type declarations, Shepherd: Richard
-      2021-19-19: Recommendation to accept
+#454: Custom type warnings, Shepherd: Tom
+      2022-01-13: Recommendation to accept
+      There was contention (by Vlad) if the possible performance
+      impact is too bad, with a bit of active discussion on Github
 
-#392: Clarify modifiers design principle (Shepherd: Alejandro)
-      2021-07-23: Alejandro asked for more eyes.
-      Discussion about grammar and compatibility with #390 open
-      Richard posted last. Please follow up!
-
-#319: NoFallibleDo, Shepherd: Alejandro
-      2021-07-23: Rejection recommended
-      Continued silence since the last update.
-      Committee comments please?
+#448: Modern Scoped Type Variables, Shepherd: Arnaud
+      2022-03-29: Arnaud makes a non-comprehensive recommendation
+      Ongoing dicussion about which parts should be accepted and which 
+      not (yet). Thanks Arnaud, for guiding the discussion.
 
 ## Waiting for Shepherd action
 
-#451: Sized Literals, Shepherd: Simon M.
-      2021-19-19: Assigned to Simon M.
-      Simon, what do you think of this?
-
-#460: migration plan for non-magical-~, Shepherd: Richard
-      2021-12-15: Assigned to Richard
+#270: Support pun-free code, Shepherd: Chris
+      2022-01-01: Assigned to Chris
 ```
